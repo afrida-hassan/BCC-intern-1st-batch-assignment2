@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Delius&display=swap");
+
+
+* {
+  font-family: "Delius", cursive;
+  font-weight: 500;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  background-color: #e0f2fe;
+}
+
+.input-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 2rem 1rem 1rem 1rem;
+}
+
+/* ইনপুট ফিল্ড */
+.input {
+  padding: 0.8
